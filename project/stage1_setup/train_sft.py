@@ -138,7 +138,7 @@ def main():
         report_to="none",
         dataloader_pin_memory=True,
         remove_unused_columns=False,
-        optim="paged_adamw_32bit",
+        optim="adamw_torch",
         seed=RANDOM_SEED,
     )
 
