@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# HuggingFace cache (下载的模型/数据会缓存到这)
+.cache/
+~/.cache/huggingface/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project outputs (这些是运行后生成的，不需要提交)
+outputs/
+data/
+checkpoints/
+*.json
+!data/*.json
+!outputs/*.json
