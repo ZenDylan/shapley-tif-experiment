@@ -299,7 +299,6 @@ def main():
         optim="paged_adamw_32bit",
         seed=RANDOM_SEED,
         max_length=DPO_TRAINING_CONFIG["max_seq_length"],
-        max_prompt_length=int(DPO_TRAINING_CONFIG["max_seq_length"] // 2),
     )
 
     dpo_trainer = DPOTrainer(
